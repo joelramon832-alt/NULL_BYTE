@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/carlosplata/Documents/GitHub/brose-CodeSight/Brose_OnboardingDashboard.csproj": {}
+    "/home/dragon/Documentos/Brose/brose/Brose_OnboardingDashboard.csproj": {}
   },
   "projects": {
-    "/Users/carlosplata/Documents/GitHub/brose-CodeSight/Brose_OnboardingDashboard.csproj": {
+    "/home/dragon/Documentos/Brose/brose/Brose_OnboardingDashboard.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/carlosplata/Documents/GitHub/brose-CodeSight/Brose_OnboardingDashboard.csproj",
+        "projectUniqueName": "/home/dragon/Documentos/Brose/brose/Brose_OnboardingDashboard.csproj",
         "projectName": "Brose_OnboardingDashboard",
-        "projectPath": "/Users/carlosplata/Documents/GitHub/brose-CodeSight/Brose_OnboardingDashboard.csproj",
-        "packagesPath": "/Users/carlosplata/.nuget/packages/",
-        "outputPath": "/Users/carlosplata/Documents/GitHub/brose-CodeSight/obj/",
+        "projectPath": "/home/dragon/Documentos/Brose/brose/Brose_OnboardingDashboard.csproj",
+        "packagesPath": "/home/dragon/.nuget/packages/",
+        "outputPath": "/home/dragon/Documentos/Brose/brose/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/carlosplata/.nuget/NuGet/NuGet.Config"
+          "/home/dragon/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -32,6 +32,11 @@
           "warnAsError": [
             "NU1605"
           ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
         }
       },
       "frameworks": {
@@ -82,7 +87,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.121/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.415/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
